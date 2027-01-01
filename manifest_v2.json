@@ -1,192 +1,192 @@
 {
- "item": {
-  "id": "com.yantian.sanxiangfree",
-  "restype": "quick_app",
-  "name": "萌趣三消",
-  "description": "萌趣三消：三张相同即可消除的休闲消除游戏，支持标准 / 挑战 / 无尽模式、固定 / 随机卡牌、道具商城（暂存、回溯、积分翻倍、洗牌、暂存区 +1）、每日签到积分，死局自动重排不卡关。完全离线单机，不联网、无广告、无内购。启动时显示可选的加群提示，可直接跳过继续游戏，不影响任何功能；输入提示码仅用于关闭后续提醒。",
-  "preview": [
-   "preview1.png",
-   "preview2.png",
-   "preview3.png",
-   "preview4.png",
-   "preview5.png"
-  ],
-  "icon": "icon.png",
-  "cover": "cover.png",
-  "author": [
-   {
-    "name": "yantian",
-    "bindABAccount": true
-   }
-  ]
- },
- "links": [],
- "downloads": {
-  "xmb9": {
-   "version": "1.0.11",
-   "versionCode": 12,
-   "file_name": "packages/universal.rpk",
-   "updatelogs": [
-    {
-     "version": "1.0.11",
-     "content": "《萌趣三消》V1.0.11 更新：\n1. 重做资源封面（1200×800，大字标题主视觉 + 两张真实界面截图）\n2. 改用作者自有 release 证书（CN=YanTian Sanxiang）重新签名，非 aiot 内置 debug 证书\n3. 免费完整版，离线单机，不联网、无广告、无内购；13 款机型通用单包"
-    }
-   ]
+  "item": {
+    "id": "com.yantian.sanxiangfree",
+    "restype": "quick_app",
+    "name": "萌趣三消",
+    "description": "萌趣三消：三张相同即可消除的休闲消除游戏，支持标准 / 挑战 / 无尽模式、固定 / 随机卡牌、道具商城（暂存、回溯、积分翻倍、洗牌、暂存区 +1）、每日签到积分，死局自动重排不卡关。完全离线单机，不联网、无广告、无内购。启动时显示可选的加群提示，可直接跳过继续游戏，不影响任何功能；输入提示码仅用于关闭后续提醒。",
+    "preview": [
+      "preview1.png",
+      "preview2.png",
+      "preview3.png",
+      "preview4.png",
+      "preview5.png"
+    ],
+    "icon": "icon.png",
+    "cover": "cover.png",
+    "author": [
+      {
+        "name": "yantian",
+        "bindABAccount": true
+      }
+    ]
   },
-  "xmb9p": {
-   "version": "1.0.11",
-   "versionCode": 12,
-   "file_name": "packages/universal.rpk",
-   "updatelogs": [
-    {
-     "version": "1.0.11",
-     "content": "《萌趣三消》V1.0.11 更新：\n1. 重做资源封面（1200×800，大字标题主视觉 + 两张真实界面截图）\n2. 改用作者自有 release 证书（CN=YanTian Sanxiang）重新签名，非 aiot 内置 debug 证书\n3. 免费完整版，离线单机，不联网、无广告、无内购；13 款机型通用单包"
+  "links": [],
+  "downloads": {
+    "xmb9": {
+      "version": "1.0.12",
+      "versionCode": 13,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.0.12",
+          "content": "《萌趣三消》V1.0.12 更新：\n1. 修复跳过加群提示弹窗后，同会话从关于/设置页返回首页时弹窗立即重新弹出的问题；跳过仅本次会话生效，下次冷启动再提示\n2. 免费完整版，离线单机，不联网、无广告、无内购；13 款机型通用单包"
+        }
+      ]
+    },
+    "xmb9p": {
+      "version": "1.0.12",
+      "versionCode": 13,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.0.12",
+          "content": "《萌趣三消》V1.0.12 更新：\n1. 修复跳过加群提示弹窗后，同会话从关于/设置页返回首页时弹窗立即重新弹出的问题；跳过仅本次会话生效，下次冷启动再提示\n2. 免费完整版，离线单机，不联网、无广告、无内购；13 款机型通用单包"
+        }
+      ]
+    },
+    "xmb10": {
+      "version": "1.0.12",
+      "versionCode": 13,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.0.12",
+          "content": "《萌趣三消》V1.0.12 更新：\n1. 修复跳过加群提示弹窗后，同会话从关于/设置页返回首页时弹窗立即重新弹出的问题；跳过仅本次会话生效，下次冷启动再提示\n2. 免费完整版，离线单机，不联网、无广告、无内购；13 款机型通用单包"
+        }
+      ]
+    },
+    "xmb10nfc": {
+      "version": "1.0.12",
+      "versionCode": 13,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.0.12",
+          "content": "《萌趣三消》V1.0.12 更新：\n1. 修复跳过加群提示弹窗后，同会话从关于/设置页返回首页时弹窗立即重新弹出的问题；跳过仅本次会话生效，下次冷启动再提示\n2. 免费完整版，离线单机，不联网、无广告、无内购；13 款机型通用单包"
+        }
+      ]
+    },
+    "xmb10p": {
+      "version": "1.0.12",
+      "versionCode": 13,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.0.12",
+          "content": "《萌趣三消》V1.0.12 更新：\n1. 修复跳过加群提示弹窗后，同会话从关于/设置页返回首页时弹窗立即重新弹出的问题；跳过仅本次会话生效，下次冷启动再提示\n2. 免费完整版，离线单机，不联网、无广告、无内购；13 款机型通用单包"
+        }
+      ]
+    },
+    "xmb11": {
+      "version": "1.0.12",
+      "versionCode": 13,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.0.12",
+          "content": "《萌趣三消》V1.0.12 更新：\n1. 修复跳过加群提示弹窗后，同会话从关于/设置页返回首页时弹窗立即重新弹出的问题；跳过仅本次会话生效，下次冷启动再提示\n2. 免费完整版，离线单机，不联网、无广告、无内购；13 款机型通用单包"
+        }
+      ]
+    },
+    "xmb11nfc": {
+      "version": "1.0.12",
+      "versionCode": 13,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.0.12",
+          "content": "《萌趣三消》V1.0.12 更新：\n1. 修复跳过加群提示弹窗后，同会话从关于/设置页返回首页时弹窗立即重新弹出的问题；跳过仅本次会话生效，下次冷启动再提示\n2. 免费完整版，离线单机，不联网、无广告、无内购；13 款机型通用单包"
+        }
+      ]
+    },
+    "xmws3": {
+      "version": "1.0.12",
+      "versionCode": 13,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.0.12",
+          "content": "《萌趣三消》V1.0.12 更新：\n1. 修复跳过加群提示弹窗后，同会话从关于/设置页返回首页时弹窗立即重新弹出的问题；跳过仅本次会话生效，下次冷启动再提示\n2. 免费完整版，离线单机，不联网、无广告、无内购；13 款机型通用单包"
+        }
+      ]
+    },
+    "xmws4": {
+      "version": "1.0.12",
+      "versionCode": 13,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.0.12",
+          "content": "《萌趣三消》V1.0.12 更新：\n1. 修复跳过加群提示弹窗后，同会话从关于/设置页返回首页时弹窗立即重新弹出的问题；跳过仅本次会话生效，下次冷启动再提示\n2. 免费完整版，离线单机，不联网、无广告、无内购；13 款机型通用单包"
+        }
+      ]
+    },
+    "xmws4xring": {
+      "version": "1.0.12",
+      "versionCode": 13,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.0.12",
+          "content": "《萌趣三消》V1.0.12 更新：\n1. 修复跳过加群提示弹窗后，同会话从关于/设置页返回首页时弹窗立即重新弹出的问题；跳过仅本次会话生效，下次冷启动再提示\n2. 免费完整版，离线单机，不联网、无广告、无内购；13 款机型通用单包"
+        }
+      ]
+    },
+    "xmws441": {
+      "version": "1.0.12",
+      "versionCode": 13,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.0.12",
+          "content": "《萌趣三消》V1.0.12 更新：\n1. 修复跳过加群提示弹窗后，同会话从关于/设置页返回首页时弹窗立即重新弹出的问题；跳过仅本次会话生效，下次冷启动再提示\n2. 免费完整版，离线单机，不联网、无广告、无内购；13 款机型通用单包"
+        }
+      ]
+    },
+    "xmws5": {
+      "version": "1.0.12",
+      "versionCode": 13,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.0.12",
+          "content": "《萌趣三消》V1.0.12 更新：\n1. 修复跳过加群提示弹窗后，同会话从关于/设置页返回首页时弹窗立即重新弹出的问题；跳过仅本次会话生效，下次冷启动再提示\n2. 免费完整版，离线单机，不联网、无广告、无内购；13 款机型通用单包"
+        }
+      ]
+    },
+    "xmrw5": {
+      "version": "1.0.12",
+      "versionCode": 13,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.0.12",
+          "content": "《萌趣三消》V1.0.12 更新：\n1. 修复跳过加群提示弹窗后，同会话从关于/设置页返回首页时弹窗立即重新弹出的问题；跳过仅本次会话生效，下次冷启动再提示\n2. 免费完整版，离线单机，不联网、无广告、无内购；13 款机型通用单包"
+        }
+      ]
+    },
+    "xmrw5xring": {
+      "version": "1.0.12",
+      "versionCode": 13,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.0.12",
+          "content": "《萌趣三消》V1.0.12 更新：\n1. 修复跳过加群提示弹窗后，同会话从关于/设置页返回首页时弹窗立即重新弹出的问题；跳过仅本次会话生效，下次冷启动再提示\n2. 免费完整版，离线单机，不联网、无广告、无内购；13 款机型通用单包"
+        }
+      ]
+    },
+    "xmrw6": {
+      "version": "1.0.12",
+      "versionCode": 13,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.0.12",
+          "content": "《萌趣三消》V1.0.12 更新：\n1. 修复跳过加群提示弹窗后，同会话从关于/设置页返回首页时弹窗立即重新弹出的问题；跳过仅本次会话生效，下次冷启动再提示\n2. 免费完整版，离线单机，不联网、无广告、无内购；13 款机型通用单包"
+        }
+      ]
     }
-   ]
   },
-  "xmb10": {
-   "version": "1.0.11",
-   "versionCode": 12,
-   "file_name": "packages/universal.rpk",
-   "updatelogs": [
-    {
-     "version": "1.0.11",
-     "content": "《萌趣三消》V1.0.11 更新：\n1. 重做资源封面（1200×800，大字标题主视觉 + 两张真实界面截图）\n2. 改用作者自有 release 证书（CN=YanTian Sanxiang）重新签名，非 aiot 内置 debug 证书\n3. 免费完整版，离线单机，不联网、无广告、无内购；13 款机型通用单包"
-    }
-   ]
-  },
-  "xmb10nfc": {
-   "version": "1.0.11",
-   "versionCode": 12,
-   "file_name": "packages/universal.rpk",
-   "updatelogs": [
-    {
-     "version": "1.0.11",
-     "content": "《萌趣三消》V1.0.11 更新：\n1. 重做资源封面（1200×800，大字标题主视觉 + 两张真实界面截图）\n2. 改用作者自有 release 证书（CN=YanTian Sanxiang）重新签名，非 aiot 内置 debug 证书\n3. 免费完整版，离线单机，不联网、无广告、无内购；13 款机型通用单包"
-    }
-   ]
-  },
-  "xmb10p": {
-   "version": "1.0.11",
-   "versionCode": 12,
-   "file_name": "packages/universal.rpk",
-   "updatelogs": [
-    {
-     "version": "1.0.11",
-     "content": "《萌趣三消》V1.0.11 更新：\n1. 重做资源封面（1200×800，大字标题主视觉 + 两张真实界面截图）\n2. 改用作者自有 release 证书（CN=YanTian Sanxiang）重新签名，非 aiot 内置 debug 证书\n3. 免费完整版，离线单机，不联网、无广告、无内购；13 款机型通用单包"
-    }
-   ]
-  },
-  "xmb11": {
-   "version": "1.0.11",
-   "versionCode": 12,
-   "file_name": "packages/universal.rpk",
-   "updatelogs": [
-    {
-     "version": "1.0.11",
-     "content": "《萌趣三消》V1.0.11 更新：\n1. 重做资源封面（1200×800，大字标题主视觉 + 两张真实界面截图）\n2. 改用作者自有 release 证书（CN=YanTian Sanxiang）重新签名，非 aiot 内置 debug 证书\n3. 免费完整版，离线单机，不联网、无广告、无内购；13 款机型通用单包"
-    }
-   ]
-  },
-  "xmb11nfc": {
-   "version": "1.0.11",
-   "versionCode": 12,
-   "file_name": "packages/universal.rpk",
-   "updatelogs": [
-    {
-     "version": "1.0.11",
-     "content": "《萌趣三消》V1.0.11 更新：\n1. 重做资源封面（1200×800，大字标题主视觉 + 两张真实界面截图）\n2. 改用作者自有 release 证书（CN=YanTian Sanxiang）重新签名，非 aiot 内置 debug 证书\n3. 免费完整版，离线单机，不联网、无广告、无内购；13 款机型通用单包"
-    }
-   ]
-  },
-  "xmws3": {
-   "version": "1.0.11",
-   "versionCode": 12,
-   "file_name": "packages/universal.rpk",
-   "updatelogs": [
-    {
-     "version": "1.0.11",
-     "content": "《萌趣三消》V1.0.11 更新：\n1. 重做资源封面（1200×800，大字标题主视觉 + 两张真实界面截图）\n2. 改用作者自有 release 证书（CN=YanTian Sanxiang）重新签名，非 aiot 内置 debug 证书\n3. 免费完整版，离线单机，不联网、无广告、无内购；13 款机型通用单包"
-    }
-   ]
-  },
-  "xmws4": {
-   "version": "1.0.11",
-   "versionCode": 12,
-   "file_name": "packages/universal.rpk",
-   "updatelogs": [
-    {
-     "version": "1.0.11",
-     "content": "《萌趣三消》V1.0.11 更新：\n1. 重做资源封面（1200×800，大字标题主视觉 + 两张真实界面截图）\n2. 改用作者自有 release 证书（CN=YanTian Sanxiang）重新签名，非 aiot 内置 debug 证书\n3. 免费完整版，离线单机，不联网、无广告、无内购；13 款机型通用单包"
-    }
-   ]
-  },
-  "xmws4xring": {
-   "version": "1.0.11",
-   "versionCode": 12,
-   "file_name": "packages/universal.rpk",
-   "updatelogs": [
-    {
-     "version": "1.0.11",
-     "content": "《萌趣三消》V1.0.11 更新：\n1. 重做资源封面（1200×800，大字标题主视觉 + 两张真实界面截图）\n2. 改用作者自有 release 证书（CN=YanTian Sanxiang）重新签名，非 aiot 内置 debug 证书\n3. 免费完整版，离线单机，不联网、无广告、无内购；13 款机型通用单包"
-    }
-   ]
-  },
-  "xmws441": {
-   "version": "1.0.11",
-   "versionCode": 12,
-   "file_name": "packages/universal.rpk",
-   "updatelogs": [
-    {
-     "version": "1.0.11",
-     "content": "《萌趣三消》V1.0.11 更新：\n1. 重做资源封面（1200×800，大字标题主视觉 + 两张真实界面截图）\n2. 改用作者自有 release 证书（CN=YanTian Sanxiang）重新签名，非 aiot 内置 debug 证书\n3. 免费完整版，离线单机，不联网、无广告、无内购；13 款机型通用单包"
-    }
-   ]
-  },
-  "xmws5": {
-   "version": "1.0.11",
-   "versionCode": 12,
-   "file_name": "packages/universal.rpk",
-   "updatelogs": [
-    {
-     "version": "1.0.11",
-     "content": "《萌趣三消》V1.0.11 更新：\n1. 重做资源封面（1200×800，大字标题主视觉 + 两张真实界面截图）\n2. 改用作者自有 release 证书（CN=YanTian Sanxiang）重新签名，非 aiot 内置 debug 证书\n3. 免费完整版，离线单机，不联网、无广告、无内购；13 款机型通用单包"
-    }
-   ]
-  },
-  "xmrw5": {
-   "version": "1.0.11",
-   "versionCode": 12,
-   "file_name": "packages/universal.rpk",
-   "updatelogs": [
-    {
-     "version": "1.0.11",
-     "content": "《萌趣三消》V1.0.11 更新：\n1. 重做资源封面（1200×800，大字标题主视觉 + 两张真实界面截图）\n2. 改用作者自有 release 证书（CN=YanTian Sanxiang）重新签名，非 aiot 内置 debug 证书\n3. 免费完整版，离线单机，不联网、无广告、无内购；13 款机型通用单包"
-    }
-   ]
-  },
-  "xmrw5xring": {
-   "version": "1.0.11",
-   "versionCode": 12,
-   "file_name": "packages/universal.rpk",
-   "updatelogs": [
-    {
-     "version": "1.0.11",
-     "content": "《萌趣三消》V1.0.11 更新：\n1. 重做资源封面（1200×800，大字标题主视觉 + 两张真实界面截图）\n2. 改用作者自有 release 证书（CN=YanTian Sanxiang）重新签名，非 aiot 内置 debug 证书\n3. 免费完整版，离线单机，不联网、无广告、无内购；13 款机型通用单包"
-    }
-   ]
-  },
-  "xmrw6": {
-   "version": "1.0.11",
-   "versionCode": 12,
-   "file_name": "packages/universal.rpk",
-   "updatelogs": [
-    {
-     "version": "1.0.11",
-     "content": "《萌趣三消》V1.0.11 更新：\n1. 重做资源封面（1200×800，大字标题主视觉 + 两张真实界面截图）\n2. 改用作者自有 release 证书（CN=YanTian Sanxiang）重新签名，非 aiot 内置 debug 证书\n3. 免费完整版，离线单机，不联网、无广告、无内购；13 款机型通用单包"
-    }
-   ]
-  }
- },
- "ext": {}
+  "ext": {}
 }

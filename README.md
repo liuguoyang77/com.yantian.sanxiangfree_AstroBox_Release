@@ -1,7 +1,7 @@
 # 萌趣三消 · AstroBox 资源仓库
 
 - 包名：`com.yantian.sanxiangfree`
-- 版本：v1.0.11（versionCode 12，13 机型通用单包，单一 RPK）
+- 版本：v1.0.12（versionCode 13，13 机型通用单包，单一 RPK）
 - 作者：眼天
 - 签名：作者自有 release 证书（CN=YanTian Sanxiang），非 aiot 内置 debug 证书
 
